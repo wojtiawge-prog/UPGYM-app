@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UP-Gym Alphen – schudnij, wzmocnij się, bądź zdrowy (podgląd PL)</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Siłownia w Alphen (Brabancja Północna), otwarta 24/7.">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/barlow-condensed-latin-800-normal.woff2" crossorigin>
+<link rel="icon" href="img/logo.webp">
+<style>
+/* VOICE: hybride – POWER (donker, rood, condensed hoofdletters) voor wie wil presteren; ZACHT (licht, warm, gewone zinnen) voor wie wil afvallen of gezond blijven
+   IDEA: de sportschool zelf: zwart staal + rode dumbbells; de lichte delen zijn de intake-tafel
+   PICTURE: eigen foto's van UP-Gym, hero = atleet met halter, scroll onthult het plan
+   COLOUR/TYPE: #0b0b0c + rood #e1262d | licht #f6f5f2; Barlow Condensed 800 + Barlow
+   LAYOUT: mobiel eerst, één kolom tot 760px, banden over de volle breedte */
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow Condensed';font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Barlow Condensed';font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-ext-800-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(fonts/barlow-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(fonts/barlow-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+2C60-2C7F,U+A720-A7FF}
+:root{--k:#0b0b0c;--k2:#17171a;--red:#e1262d;--paper:#f6f5f2;--ink:#151515;--muted:#5c5f66;--blush:#fbeceb;--line:#e6e3de;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.cond{font-family:'Barlow Condensed',Barlow,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.005em;line-height:.92}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;border:0;cursor:pointer;transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 14px 34px -14px rgba(225,38,45,.8)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.btn.dark{background:var(--ink);color:#fff}
+:focus-visible{outline:3px solid #ffb4b6;outline-offset:3px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+button,input,select,textarea{font:inherit}</style>
+</head>
+<body>
+
+<style>
+.concept{background:#ffd5d6;color:#5a0a0d;font-size:13px;text-align:center;padding:4px 12px}.concept a{display:inline-flex;align-items:center;min-height:44px;color:inherit}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.92);backdrop-filter:blur(10px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:66px}
+.nav img{height:38px;width:auto}
+.nav ul{display:none;list-style:none;margin:0 auto;padding:0;gap:26px;font-size:15px}
+.nav ul a{text-decoration:none;opacity:.8}.nav ul a:hover{opacity:1}
+.nav .btn{min-height:44px;padding:0 18px;font-size:15px;margin-left:auto}
+@media(min-width:900px){.nav ul{display:flex}.nav .btn{margin-left:0}}
+</style>
+<div id="ann" hidden style="background:#e1262d;color:#fff;text-align:center;font-weight:600;padding:10px 14px;font-size:15px"></div>
+<header class="nav"><div class="wrap">
+  <a href="#top" aria-label="UP-Gym" style="display:inline-flex;align-items:center;min-height:44px"><img src="img/logo.webp" alt="UP-Gym – Ultimate Performance" width="86" height="38"></a>
+  <ul><li><a href="#doel">Twój cel</a></li><li><a href="#atleet">Trenuj jak sportowiec</a></li><li><a href="#rooster">Grafik</a></li><li><a href="#powermama">PowerMama</a></li><li><a href="#prijzen">Cennik</a></li><li><a href="#team">Zespół</a></li></ul>
+  <a href="index.html" lang="nl" hreflang="nl" style="text-decoration:none;font-weight:700;font-size:14px;border:1px solid rgba(255,255,255,.3);border-radius:99px;min-height:44px;min-width:44px;display:grid;place-items:center">NL</a>
+  <a class="btn red" href="#intake">Darmowa konsultacja</a>
+</div></header>
+
+<!-- ===== HERO · POWER ===== -->
+<style>
+.hero{position:relative;background:var(--k);color:#fff;overflow:hidden;min-height:min(92svh,860px);display:grid;align-items:end}
+.hero .ph{position:absolute;inset:0}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:62% 30%;animation:kb 18s ease-out both}
+@keyframes kb{from{transform:scale(1.12)}}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.15) 0%,rgba(11,11,12,.55) 45%,var(--k) 92%),linear-gradient(90deg,rgba(11,11,12,.85),transparent 70%)}
+.hero .in{position:relative;padding:120px 0 56px}
+.hero h1{font-size:clamp(3.1rem,11vw,7.6rem);margin:0}
+.hero h1 span{display:block;overflow:hidden}
+.hero h1 span i{display:inline-block;font-style:normal;animation:up 1s cubic-bezier(.16,1,.3,1) both}
+.hero h1 span:nth-child(2) i{animation-delay:.1s}.hero h1 span:nth-child(3) i{animation-delay:.2s;color:var(--red)}
+@keyframes up{from{transform:translateY(105%)}}
+.hero p.lead{font-size:clamp(18px,2.2vw,21px);max-width:34rem;margin:22px 0 30px;color:#e8e8ea}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.12);margin-top:46px;border-radius:18px;overflow:hidden}
+.facts div{background:rgba(23,23,26,.85);padding:16px 14px}
+.facts b{display:block;font-family:'Barlow Condensed';font-weight:800;font-size:clamp(22px,4vw,30px);line-height:1;text-transform:uppercase}
+.facts span{font-size:13px;color:#b9bac0}
+</style>
+<main id="main">
+<section class="hero" id="top">
+  <div class="ph"><img data-img="hero" src="img/hero.webp" alt="Athlete training with a barbell at UP-Gym" width="1600" height="1600" fetchpriority="high"></div>
+  <div class="wrap in">
+    <h1 class="cond"><span><i data-k="hero.1">Schudnij.</i></span><span><i data-k="hero.2">Wzmocnij się.</i></span><span><i data-k="hero.3">Bądź zdrowy.</i></span></h1>
+    <p class="lead" data-k="hero.lead">Jakikolwiek masz cel: nasi trenerzy układają plan na twoim poziomie. Od pierwszego treningu do pierwszego Hyroxa.</p>
+    <div class="ctas"><a class="btn red" href="#intake">Umów darmową konsultację</a><a class="btn ghost" href="#doel">Co dla mnie?</a></div>
+    <div class="facts"><div><b>24/7</b><span>otwarte, trenujesz kiedy chcesz</span></div><div><b>6 trenerów</b><span>każdy z własną specjalizacją</span></div><div><b>Fizjo i dietetyk</b><span>współpracują z nami</span></div></div>
+  </div>
+</section>
+
+<!-- ===== DOEL-KIEZER · ZACHT (power-kaart voor prestaties) ===== -->
+<style>
+.doel{padding:clamp(64px,9vw,120px) 0}
+.doel h2,.soft h2{font-family:'Barlow Condensed';font-weight:700;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;margin:0 0 12px;letter-spacing:-.005em}
+.doel .sub,.soft .sub{color:var(--muted);font-size:19px;max-width:36rem;margin:0 0 30px}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+@media(min-width:760px){.chips{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:18px;padding:16px;text-align:left;cursor:pointer;min-height:86px;font:inherit;display:grid;gap:4px;transition:border-color .2s,transform .2s}
+.chip b{font-size:18px;line-height:1.2}.chip small{color:var(--muted);font-size:14px}
+.chip[aria-pressed=true]{border-color:var(--red);box-shadow:0 0 0 3px var(--blush)}
+.chip.pw[aria-pressed=true]{background:var(--k);color:#fff;border-color:var(--k);box-shadow:0 0 0 3px #ffd5d6}.chip.pw[aria-pressed=true] small{color:#b9bac0}
+.res{border-radius:26px;display:grid;overflow:hidden;background:#fff;border:1px solid var(--line);transition:background .5s,color .5s}
+@media(min-width:760px){.res{grid-template-columns:1.1fr 1fr}}
+.res .tx{padding:clamp(22px,4vw,40px)}
+.res .tag{display:inline-block;background:var(--blush);color:#9b1218;font-weight:600;font-size:14px;border-radius:99px;padding:4px 12px}
+.res h3{font-family:'Barlow Condensed';font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.05;margin:14px 0 10px}
+.res ul{padding:0;margin:0 0 22px;list-style:none;display:grid;gap:8px}
+.res li{padding-left:28px;position:relative}.res li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:10px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
+.res .meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-bottom:24px;font-size:15px;color:var(--muted)}.res .meta b{color:inherit;display:block;font-size:22px;color:var(--ink)}
+.res .im{min-height:260px;position:relative}.res .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.res.pw{background:var(--k);color:#fff;border-color:var(--k)}.res.pw .tag{background:var(--red);color:#fff}.res.pw .meta{color:#b9bac0}.res.pw .meta b{color:#fff}
+.res.pw h3{font-weight:800;text-transform:uppercase}
+.res .tx>*{animation:fade .5s both}@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+</style>
+<section class="doel" id="doel"><div class="wrap">
+  <h2 data-k="h1" class="rv">Co chcesz osiągnąć?</h2>
+  <p data-k="s1" class="sub rv">Wybierz cel. Od razu pokażemy, co pasuje, ile kosztuje i kto cię poprowadzi.</p>
+  <div class="chips" role="group" aria-label="Pick your goal">
+    <button class="chip" data-g="afvallen" aria-pressed="true"><b>Schudnąć</b><small>na stałe, bez głodówek</small></button>
+    <button class="chip" data-g="gezond" aria-pressed="false"><b>Lepsza forma i zdrowie</b><small>także po kontuzji</small></button>
+    <button class="chip" data-g="mama" aria-pressed="false"><b>W ciąży lub po porodzie</b><small>bezpiecznie i silnie</small></button>
+    <button class="chip pw" data-g="power" aria-pressed="false"><b>Siła i wyniki</b><small>WOD, Hyrox, siła</small></button>
+  </div>
+  <div class="res" id="res" aria-live="polite"></div>
+</div></section>
+
+<!-- ===== HOE HET WERKT · ZACHT ===== -->
+<style>
+.soft{padding:clamp(64px,9vw,120px) 0;background:#fff}
+.how{display:grid;gap:30px;align-items:center}
+@media(min-width:860px){.how{grid-template-columns:1fr 1.05fr}}
+.how .im{border-radius:26px;overflow:hidden;aspect-ratio:4/5;max-height:620px}
+.how .im img{width:100%;height:100%;object-fit:cover}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:20px;border-radius:20px;background:var(--paper)}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;font:800 24px 'Barlow Condensed'}
+.steps b{font-size:20px;display:block;margin-bottom:2px}.steps span{color:var(--muted)}
+</style>
+<section class="soft"><div class="wrap how">
+  <div class="im rv"><img src="img/intake.webp" alt="Coach guiding a member during the intake" loading="lazy" width="900" height="1350"></div>
+  <div>
+    <h2 data-k="h2" class="rv">Nie musisz być w formie, żeby zacząć</h2>
+    <p data-k="s2" class="sub rv">Nie dostajesz klucza i „powodzenia”. Dostajesz plan, trenera i uczciwe pomiary.</p>
+    <ol class="steps">
+      <li class="rv"><div><b>Darmowa konsultacja</b><span>Rozmawiamy o celu, doświadczeniu i ewentualnych dolegliwościach. Bez zobowiązań.</span></div></li>
+      <li class="rv"><div><b>Twój plan</b><span>Trening na twoim poziomie, z naciskiem na technikę i mobilność. W razie potrzeby z fizjoterapeutą, podologiem lub dietetykiem.</span></div></li>
+      <li class="rv"><div><b>Trening i pomiary</b><span>Sam, w grupie albo 1 na 1. W Fitness+ co miesiąc mierzymy postępy.</span></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- ===== TRAIN ALS EEN ATLEET · POWER ===== -->
+<style>
+.atl{background:var(--k);color:#fff;padding:clamp(70px,10vw,130px) 0;overflow:hidden;position:relative}
+.atl h2{font-size:clamp(3rem,9vw,6.4rem);margin:0 0 18px}.atl h2 em{font-style:normal;color:var(--red)}
+.atl .sub{color:#c9cad0;font-size:19px;max-width:38rem;margin:0 0 40px}
+.marq{display:flex;gap:40px;white-space:nowrap;font:800 clamp(40px,8vw,90px)/1 'Barlow Condensed';text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.42);margin:0 0 56px;animation:mq 26s linear infinite;width:max-content}
+@keyframes mq{to{transform:translateX(-50%)}}
+.agrid{display:grid;gap:14px}
+@media(min-width:860px){.agrid{grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto}}
+.tile{position:relative;border-radius:22px;overflow:hidden;background:var(--k2);min-height:260px}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.tile:hover img{transform:scale(1.05)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(11,11,12,.92))}
+.tile .t{position:absolute;left:20px;right:20px;bottom:18px;z-index:1}
+.tile .t b{display:block;font:800 30px/1 'Barlow Condensed';text-transform:uppercase}.tile .t span{color:#d4d5da;font-size:15px}
+.tile.big{min-height:420px}@media(min-width:860px){.tile.big{grid-row:span 2}}
+.box{border-radius:22px;padding:24px;background:var(--k2);border:1px solid #26262b}
+.box b.n{font:800 clamp(64px,9vw,96px)/.9 'Barlow Condensed';color:var(--red);display:block}
+.box p{margin:8px 0 0;color:#c9cad0}
+.gear{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.gear span{border:1px solid #33333a;border-radius:99px;padding:6px 12px;font-size:14px;color:#e2e2e6}
+</style>
+<section class="atl" id="atleet">
+  <div class="marq" aria-hidden="true"><span>WOD</span><span>Hyrox</span><span>Powerlifting</span><span>Weightlifting</span><span>Calisthenics</span><span>WOD</span><span>Hyrox</span><span>Powerlifting</span><span>Weightlifting</span><span>Calisthenics</span></div>
+  <div class="wrap">
+    <h2 data-k="h3" class="cond rv">Trenuj jak <em>sportowiec</em></h2>
+    <p data-k="s3" class="sub rv">Założona przez Johana Vermondena, zawodnika functional fitness na wysokim poziomie. Trenujesz tu jak on: skutecznie, w oparciu o naukę, ciężko tam, gdzie trzeba.</p>
+    <div class="agrid">
+      <div class="tile big rv"><img src="img/lift.webp" alt="Olympic lift during a functional fitness competition" loading="lazy" width="900" height="1350"><div class="t"><b>WOD</b><span>Rozgrzewka, siła lub technika i trening dnia. Martwy ciąg, przysiad przedni i pompki w staniu na rękach poznajesz krok po kroku.</span></div></div>
+      <div class="tile rv"><img src="img/jump.webp" alt="Explosive training" loading="lazy" width="700" height="1050"><div class="t"><b>Endurance</b><span>45 minut pod Hyrox: spacer farmera, wykroki, wioślarz.</span></div></div>
+      <div class="box rv"><b class="n" data-count="24">24</b><p><strong>Godziny na dobę, 7 dni w tygodniu.</strong> W każdym karnecie.</p></div>
+      <div class="box rv" style="grid-column:span 1"><b style="font:800 28px/1 'Barlow Condensed';text-transform:uppercase">Sprzęt</b><div class="gear"><span>Hantle do 60 kg</span><span>Squat stations</span><span>Wyciągi i maszyny</span><span>Wolna strefa treningowa</span><span>Cardio</span></div></div>
+      <div class="tile rv"><img src="img/rack.webp" alt="Rack with bumper plates" loading="lazy" width="700" height="1050"><div class="t"><b>Open gym</b><span>Kulturystyka, trójbój, podnoszenie ciężarów, kalistenika.</span></div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== ROOSTER (data uit de app) ===== -->
+<style>
+.ro{padding:clamp(64px,9vw,110px) 0;background:var(--paper)}
+.ro h2{font-family:'Barlow Condensed';font-weight:700;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;margin:0 0 10px}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin:22px 0 14px;scrollbar-width:none}
+.days button{flex:none;min-width:64px;min-height:64px;border-radius:16px;border:1.5px solid var(--line);background:#fff;font:600 14px Barlow;cursor:pointer;display:grid;place-items:center;line-height:1.1}
+.days button b{font:800 22px 'Barlow Condensed'}
+.days button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.days button.today:not([aria-pressed=true]){border-color:var(--red)}
+.cls{display:grid;gap:10px}
+.cl{display:grid;grid-template-columns:76px 1fr auto;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.cl .tm{font:800 26px/1 'Barlow Condensed'}.cl .tm small{display:block;font:600 12px Barlow;color:var(--muted)}
+.cl .ty{display:inline-block;border-radius:99px;padding:3px 10px;color:#fff;font-size:13px;font-weight:600}
+.cl .co{color:var(--muted);font-size:15px;margin-top:4px}
+.cl .sp{font-size:14px;text-align:right;white-space:nowrap}.cl .sp b{display:block;font-size:16px}
+.cl .sp.full b{color:var(--red)}
+@media(max-width:520px){.cl{grid-template-columns:64px 1fr}.cl .sp{grid-column:2;text-align:left}}
+.ro .emp{color:var(--muted);padding:20px;background:#fff;border-radius:18px;text-align:center}
+</style>
+<section class="ro" id="rooster"><div class="wrap">
+  <h2 data-k="h4" class="rv">Grafik na ten tydzień</h2>
+  <p class="rv" style="color:var(--muted);font-size:18px;max-width:36rem;margin:0">Wybierz zajęcia i zapisz się na darmowy trening próbny. Członkowie zapisują się w aplikacji.</p>
+  <div class="days" id="days" role="group" aria-label="Pick a day"></div>
+  <div class="cls" id="cls" aria-live="polite"></div>
+  <p style="font-size:13px;color:var(--muted);margin-top:12px">Przykładowy grafik w demo – trenerzy zmieniają godziny w aplikacji, a strona aktualizuje się sama.</p>
+</div></section>
+
+<!-- ===== DE APP (power) ===== -->
+<style>
+.app{background:var(--k);color:#fff;padding:clamp(70px,10vw,120px) 0;overflow:hidden}
+.app .g{display:grid;gap:40px;align-items:center}@media(min-width:900px){.app .g{grid-template-columns:1fr 1fr}}
+.app h2{font-size:clamp(2.8rem,8vw,5.4rem);margin:0 0 16px}.app h2 em{color:var(--red);font-style:normal}
+.feat{display:grid;gap:12px;margin:26px 0 30px}
+.feat>div{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.feat i{width:44px;height:44px;border-radius:14px;background:#1d1d21;display:grid;place-items:center;color:var(--red);font-style:normal;font-weight:800}
+.feat b{display:block;font-size:18px}.feat span{color:#b9bac0}
+.phone{justify-self:center;width:min(330px,86vw);aspect-ratio:9/19;border-radius:46px;background:#1a1a1e;padding:12px;box-shadow:0 40px 90px -30px rgba(225,38,45,.45),inset 0 0 0 2px #2c2c33;transform:rotate(-4deg)}
+.phone .scr{height:100%;border-radius:36px;overflow:hidden;background:#f6f5f2;color:#151515;display:flex;flex-direction:column}
+.phone .hd{background:#0b0b0c;color:#fff;padding:22px 16px 16px}.phone .hd small{color:#b9bac0}.phone .hd b{display:block;font:800 26px/1 'Barlow Condensed';text-transform:uppercase;margin-top:4px}
+.phone .ex{margin:8px 10px 0;background:#fff;border-radius:14px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.phone .ex b{display:block}.phone .ex span{color:#5c5f66;font-size:12px}
+.phone .ok{width:26px;height:26px;border-radius:50%;background:#e1262d;color:#fff;display:grid;place-items:center;font-size:14px;font-weight:800}
+.phone .ok.o{background:#ececec;color:#999}
+.phone .tip{margin:8px 10px 0;background:#fdeceb;color:#8c1218;border-radius:10px;padding:7px 10px;font-size:12px;font-weight:700}.phone .stk{margin:10px 10px 0;background:#0b0b0c;color:#fff;border-radius:14px;padding:10px 12px;display:flex;gap:10px;align-items:center}.phone .stk b{font:800 26px/1 'Barlow Condensed';color:#e1262d}.phone .stk span{font-size:12px;color:#b9bac0;line-height:1.3}.phone .stk strong{display:block;color:#fff;font-size:13px}.phone .bt{margin:auto 10px 14px;background:#e1262d;color:#fff;border-radius:99px;text-align:center;padding:12px;font-weight:700}
+</style>
+<section class="app" id="app"><div class="wrap g">
+  <div>
+    <h2 data-k="h5" class="cond rv">Trener <em>w kieszeni</em></h2>
+    <p class="rv" style="color:#c9cad0;font-size:19px;max-width:32rem">Koniec z kartkami. Plan od trenera czeka w aplikacji UP-Gym.</p>
+    <div class="feat">
+      <div class="rv"><i>1</i><div><b>Plan dzień po dniu</b><span>Ćwiczenia, serie, powtórzenia i przerwy od trenera.</span></div></div>
+      <div class="rv"><i>2</i><div><b>Zapisuj ciężary</b><span>Widzisz, co zrobiłeś ostatnio, i to przebijasz.</span></div></div>
+      <div class="rv"><i>3</i><div><b>Zapisy na zajęcia</b><span>WOD, Endurance i PowerMama, wolne miejsca na żywo.</span></div></div>
+      <div class="rv"><i>4</i><div><b>Postępy</b><span>Waga, pomiary i rekordy na jednym wykresie.</span></div></div>
+    </div>
+  </div>
+  <div class="phone rv" aria-hidden="true"><div class="scr">
+    <div class="hd"><small>Dziś · Redukcja – 12 tygodni</small><b>Siła</b></div>
+    <div class="tip">Ostatnio wszystko zrobione → spróbuj 24 kg</div>
+    <div class="ex"><div><b>Goblet squat</b><span>4 × 12 · ostatnio 22 kg</span></div><span class="ok">✓</span></div>
+    <div class="ex"><div><b>Push-up (incline)</b><span>3 × 10</span></div><span class="ok">✓</span></div>
+    <div class="ex"><div><b>Kettlebell deadlift</b><span>4 × 12 · 20 kg</span></div><span class="ok o">3</span></div>
+    <div class="ex"><div><b>Cable row</b><span>3 × 12</span></div><span class="ok o">4</span></div>
+    <div class="stk"><b>4</b><span><strong>4 tygodnie z rzędu</strong>21 treningów · +8 kg w przysiadzie</span></div>
+    <div class="bt">Przerwa: 0:42</div>
+  </div></div>
+</div></section>
+
+<!-- ===== POWERMAMA · ZACHT ===== -->
+<style>
+.pm{padding:clamp(64px,9vw,120px) 0;background:var(--blush)}
+.pm .g{display:grid;gap:30px;align-items:center}@media(min-width:860px){.pm .g{grid-template-columns:1.1fr 1fr}}
+.pm .im{border-radius:26px;overflow:hidden}.pm .im img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.pm h2{font-family:'Barlow Condensed';font-weight:700;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;margin:0 0 12px}
+.pm .opts{display:grid;gap:10px;margin:22px 0}
+.pm .opt{display:flex;justify-content:space-between;gap:14px;background:#fff;border-radius:16px;padding:14px 16px}
+.pm .opt b{display:block}.pm .opt span{color:var(--muted);font-size:15px}.pm .opt strong{font-size:20px;white-space:nowrap}
+.pm .next{display:inline-flex;gap:8px;align-items:center;background:#fff;border-radius:99px;padding:8px 14px;font-weight:600;font-size:15px}
+.pm .next i{width:9px;height:9px;border-radius:50%;background:var(--red);animation:pulse 1.6s infinite}@keyframes pulse{50%{opacity:.3}}
+</style>
+<section class="pm" id="powermama"><div class="wrap g">
+  <div class="im rv"><img src="img/pm.webp" alt="PowerMama group training together" loading="lazy" width="1200" height="800"></div>
+  <div>
+    <span class="next rv"><i></i><span id="pmnext">Następna grupa startuje we wtorek 22 grudnia, 19:15</span></span>
+    <h2 data-k="h6" class="rv" style="margin-top:16px">PowerMama: silna w ciąży i po niej</h2>
+    <p class="rv" style="color:var(--muted);font-size:18px;margin:0">Prowadzi Camelia, certyfikowana trenerka PowerMama. Pilnuje postawy, oddechu i techniki.</p>
+    <div class="opts">
+      <div class="opt rv"><div><b>PowerMama Ciąża · grupa</b><span>6 tygodni, maks. 6 osób, od 0 do 30 tygodnia</span></div><strong data-price="pm1">€160</strong></div>
+      <div class="opt rv"><div><b>PowerMama Ciąża · 1 na 1</b><span>6 sesji w dogodnym terminie</span></div><strong data-price="pm2">€250</strong></div>
+      <div class="opt rv"><div><b>Core Restore · 1 na 1</b><span>4 tygodnie po porodzie, dziecko może być z tobą</span></div><strong data-price="core">€170</strong></div>
+    </div>
+    <p style="font-size:14px;color:var(--muted)">Kurs grupowy bywa refundowany z dodatkowego ubezpieczenia zdrowotnego.</p>
+  </div>
+</div></section>
+
+<!-- ===== PRIJZEN · ZACHT ===== -->
+<style>
+.tabs{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:99px;padding:5px;gap:4px;margin-bottom:24px;flex-wrap:wrap}
+.tabs button{border:0;background:none;border-radius:99px;min-height:46px;padding:0 18px;font:600 16px Barlow;cursor:pointer;color:var(--muted)}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.price{display:grid;gap:14px}@media(min-width:860px){.price{grid-template-columns:1.2fr 1fr 1fr}}
+.pc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px}
+.pc h3{margin:0 0 4px;font-size:20px}.pc .amt{font:800 56px/1 'Barlow Condensed';margin:14px 0 4px}.pc .amt small{font:600 16px Barlow;color:var(--muted)}
+.pc p{color:var(--muted);margin:0 0 6px;font-size:15px}
+.pc.main{border:2px solid var(--red)}
+input[type=range]{width:100%;accent-color:var(--red);height:40px}
+.lbls{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+.plist{display:grid;gap:8px;margin-top:12px}.plist div{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:8px;font-size:15px}.plist b{white-space:nowrap}
+</style>
+<section class="soft" id="prijzen" style="background:var(--paper)"><div class="wrap">
+  <h2 data-k="h7" class="rv">Jasne ceny, bez drobnego druku</h2>
+  <p data-k="s7" class="sub rv">Każdy karnet fitness obejmuje dostęp 24/7. Zawsze najpierw darmowa konsultacja.</p>
+  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="fit">Fitness</button><button role="tab" aria-selected="false" data-tab="groep">Zajęcia grupowe</button><button role="tab" aria-selected="false" data-tab="plus">Opieka trenera</button></div>
+  <div id="ptab"></div>
+</div></section>
+
+
+<!-- ===== GALERIJ ===== -->
+<style>
+.gal{background:var(--k);padding:clamp(56px,8vw,96px) 0 clamp(56px,8vw,96px)}
+.gal h2{color:#fff;font-size:clamp(2.6rem,7vw,4.6rem);margin:0 0 22px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(20px,calc((100vw - 1180px)/2));scrollbar-width:none}
+.strip figure{flex:none;width:min(78vw,380px);margin:0;scroll-snap-align:start;border-radius:20px;overflow:hidden;background:#1a1a1e}
+.strip img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.strip figcaption{color:#c9cad0;font-size:14px;padding:10px 14px}
+.gal .nav2{display:flex;gap:8px;margin-top:16px}
+.gal .nav2 button{width:48px;height:48px;border-radius:50%;border:1px solid #33333a;background:none;color:#fff;font-size:20px;cursor:pointer}
+</style>
+<section class="gal" aria-label="Gallery"><div class="wrap"><h2 data-k="h8" class="cond rv">Zajrzyj do środka</h2></div>
+  <div class="strip" id="strip" tabindex="0">
+    <figure><img data-img="gal1" src="img/row.webp" alt="Rowers by the open roller door" loading="lazy" width="1200" height="800"><figcaption data-k="galc1">Cardio przy dziennym świetle</figcaption></figure>
+    <figure><img data-img="gal2" src="img/rack.webp" alt="Rack with bumper plates" loading="lazy" width="700" height="1050"><figcaption data-k="galc2">Talerze i stojaki</figcaption></figure>
+    <figure><img data-img="gal3" src="img/jump.webp" alt="Explosive training" loading="lazy" width="700" height="1050"><figcaption data-k="galc3">Functional zone</figcaption></figure>
+    <figure><img data-img="gal4" src="img/plates.webp" alt="Loading a barbell" loading="lazy" width="700" height="1050"><figcaption data-k="galc4">Trójbój i podnoszenie ciężarów</figcaption></figure>
+    <figure><img data-img="gal5" src="img/core.webp" alt="Core Restore training" loading="lazy" width="700" height="1052"><figcaption data-k="galc5">PowerMama Core Restore</figcaption></figure>
+  </div>
+  <div class="wrap nav2"><button type="button" data-g="-1" aria-label="Previous photo">←</button><button type="button" data-g="1" aria-label="Next photo">→</button></div>
+</section>
+
+<!-- ===== TEAM · HYBRIDE ===== -->
+<style>
+.team{padding:clamp(64px,9vw,120px) 0;background:#fff}
+.own{display:grid;gap:14px;margin-bottom:14px}@media(min-width:760px){.own{grid-template-columns:1fr 1fr}}
+.oc{display:grid;grid-template-columns:42% 1fr;border-radius:24px;overflow:hidden;min-height:300px}
+.oc img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.oc .t{padding:22px}.oc .t b{display:block;font-size:22px;line-height:1.1}.oc .t small{display:block;font-weight:600;margin:4px 0 10px}
+.oc.pw{background:var(--k);color:#fff}.oc.pw small{color:var(--red)}.oc.pw p{color:#c9cad0}
+.oc.sf{background:var(--blush)}.oc.sf small{color:#9b1218}.oc.sf p{color:#4b4e55}
+.oc p{margin:0;font-size:15px}
+.coaches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(min-width:860px){.coaches{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cc{border-radius:20px;overflow:hidden;background:var(--paper)}.cc img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.cc .t{padding:12px 14px}.cc b{display:block}.cc span{font-size:14px;color:var(--muted);line-height:1.4;display:block}
+</style>
+<section class="team" id="team"><div class="wrap">
+  <h2 data-k="h9" class="rv" style="font-family:'Barlow Condensed';font-weight:700;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;margin:0 0 30px">Zespół za twoimi wynikami</h2>
+  <div class="own">
+    <article class="oc pw rv"><img data-img="team1" src="img/johan.webp" alt="Johan Vermonden" loading="lazy" width="600" height="900"><div class="t"><b data-k="team1.n">Johan Vermonden</b><small data-k="team1.r">Założyciel</small><p data-k="team1.b">Startował na wysokim poziomie w functional fitness. Skutecznie, naukowo, praktycznie: siła, redukcja tłuszczu, wyniki sportowe.</p></div></article>
+    <article class="oc sf rv"><img data-img="team2" src="img/camelia.webp" alt="Camelia Vermonden" loading="lazy" width="600" height="800"><div class="t"><b data-k="team2.n">Camelia Vermonden</b><small data-k="team2.r">Współwłaścicielka · trenerka PowerMama</small><p data-k="team2.b">Skuteczne odchudzanie, budowa mięśni i zdrowe starzenie się, także w menopauzie. Specjalistka od treningu funkcjonalnego i zdrowego stylu życia.</p></div></article>
+  </div>
+  <div class="coaches">
+    <div class="cc rv"><img data-img="team3" src="img/bart.webp" alt="Bart Reukers" loading="lazy" width="500" height="625"><div class="t"><b data-k="team3.n">Bart</b><span data-k="team3.b">Treningi personalne, zajęcia grupowe i sala. Kulturystyka i fitness.</span></div></div>
+    <div class="cc rv"><img data-img="team4" src="img/chris.webp" alt="Chris Mulder" loading="lazy" width="500" height="889"><div class="t"><b data-k="team4.n">Chris</b><span data-k="team4.b">Plany funkcjonalne na siłę, mobilność i wytrzymałość.</span></div></div>
+    <div class="cc rv"><img data-img="team5" src="img/flor.webp" alt="Flor Theeuwes" loading="lazy" width="500" height="667"><div class="t"><b data-k="team5.n">Flor</b><span data-k="team5.b">Buduje na twoich mocnych stronach.</span></div></div>
+    <div class="cc rv"><img data-img="team6" src="img/gurcan.webp" alt="Gurcan Yigit" loading="lazy" width="500" height="667"><div class="t"><b data-k="team6.n">Gurcan</b><span data-k="team6.b">Redukcja, siła i zdrowie dopasowane do twojego stylu życia.</span></div></div>
+  </div>
+</div></section>
+
+<!-- ===== ERVARINGEN · ZACHT ===== -->
+<style>
+.rev{padding:clamp(64px,9vw,110px) 0}
+.rgrid{display:grid;gap:12px}@media(min-width:860px){.rgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px}
+.rc .who{display:flex;align-items:center;gap:12px;margin-bottom:12px}.rc .av{width:46px;height:46px;border-radius:50%;background:var(--blush);color:#9b1218;display:grid;place-items:center;font-weight:700}
+.rc p{margin:0;font-size:17px}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+</style>
+<section class="rev"><div class="wrap">
+  <h2 data-k="h10" class="rv" style="font-family:'Barlow Condensed';font-weight:700;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;margin:0 0 26px">Prawdziwi ludzie, prawdziwe postępy</h2>
+  <div class="rgrid">
+    <div class="rc rv"><div class="who"><span class="av">D</span><b>Dorien, 38</b></div><p>Trening dopasowany do jej możliwości. Teraz silniejsza, lepiej je i trenuje sama 2–3 razy w tygodniu.</p></div>
+    <div class="rc rv"><div class="who"><span class="av">J</span><b>Jorine, 54</b></div><p>Silniejsza psychicznie. Trenuje 2–3 razy w tygodniu bez opieki.</p></div>
+    <div class="rc rv"><div class="who"><span class="av">M</span><b>Mark, 38</b></div><p>Trenuje trzy razy w tygodniu z Johanem i ma więcej dyscypliny w jedzeniu.</p></div>
+  </div>
+  <div class="rgrid" style="margin-top:12px">
+    <div class="rc rv" style="border-style:dashed;text-align:center;color:var(--muted)"><div style="aspect-ratio:16/9;border-radius:14px;background:repeating-linear-gradient(45deg,#f1efeb 0 12px,#e9e6e1 12px 24px);display:grid;place-items:center;margin-bottom:10px;font-weight:600">[Metamorfoza: przed / po]</div>Prawdziwe zdjęcia członka, tylko za pisemną zgodą.</div>
+    <div class="rc rv" style="text-align:center;color:var(--muted)"><div style="aspect-ratio:16/9;border-radius:14px;background:#fff6d6;display:grid;place-items:center;margin-bottom:10px;font-weight:600"><span style="font:800 44px/1 'Barlow Condensed';color:var(--ink)">4.8 ★</span></div>62 opinie w Google. W produkcji na żywo z wizytówki.</div>
+    <div class="rc rv" style="border-style:dashed;text-align:center;color:var(--muted)"><div style="aspect-ratio:16/9;border-radius:14px;background:repeating-linear-gradient(45deg,#f1efeb 0 12px,#e9e6e1 12px 24px);display:grid;place-items:center;margin-bottom:10px;font-weight:600">[Wideo: 30 s po siłowni]</div>Nagrane telefonem, my montujemy.</div>
+  </div>
+  <p class="note">Opinie streszczone z up-gym.nl. Szare pola to miejsca na ich własne materiały.</p>
+</div></section>
+
+
+<!-- ===== LOCATIE ===== -->
+<style>
+.loc{padding:clamp(56px,8vw,100px) 0;background:var(--paper)}
+.loc .g{display:grid;gap:20px;align-items:center}@media(min-width:860px){.loc .g{grid-template-columns:1.2fr 1fr}}
+.loc .map{border-radius:24px;overflow:hidden;background:#1a1a1e;aspect-ratio:4/3;position:relative}
+.loc h2{font-family:'Barlow Condensed';font-weight:700;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;margin:0 0 12px}
+.loc .rows div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:12px 0}
+</style>
+<section class="loc" id="locatie"><div class="wrap g">
+  <div class="map rv"><svg viewBox="0 0 400 300" width="100%" height="100%" role="img" aria-label="Kaart: UP-Gym aan de Looiersweg in Alphen, tussen Breda, Tilburg en Baarle">
+    <rect width="400" height="300" fill="#151518"/>
+    <g stroke="#2a2a30" stroke-width="1"><path d="M0 60H400M0 120H400M0 180H400M0 240H400M60 0V300M140 0V300M220 0V300M300 0V300"/></g>
+    <path d="M0 210C80 200 120 150 200 150S330 110 400 90" stroke="#3a3a42" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M200 300V150" stroke="#3a3a42" stroke-width="7"/>
+    <circle cx="200" cy="150" r="40" fill="#e1262d" opacity=".14"/><circle cx="200" cy="150" r="22" fill="#e1262d" opacity=".25"/>
+    <circle cx="200" cy="150" r="9" fill="#e1262d" stroke="#fff" stroke-width="3"/>
+    <text x="214" y="140" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="22">UP-GYM</text>
+    <text x="214" y="160" fill="#b9bac0" font-family="Barlow" font-size="13">Looiersweg 3a</text>
+    <text x="30" y="80" fill="#8e8f96" font-family="Barlow" font-size="13">← Breda</text>
+    <text x="320" y="70" fill="#8e8f96" font-family="Barlow" font-size="13">Tilburg →</text>
+    <text x="210" y="285" fill="#8e8f96" font-family="Barlow" font-size="13">↓ Baarle-Nassau</text>
+  </svg></div>
+  <div>
+    <h2 data-k="h11" class="rv">Wpadnij, wejdź, trenuj</h2>
+    <div class="rows">
+      <div><span>Adres</span><b data-k="loc1">Looiersweg 3a, 5131 BE Alphen</b></div>
+      <div><span>Otwarte</span><b data-k="loc2">24/7 dla członków</b></div>
+      <div><span>Godziny z obsługą</span><b data-k="loc3">pn–pt 8:00–22:00 · sb–nd 8:00–13:00</b></div>
+      <div><span>Telefon</span><b data-k="loc4">+31 6 53 78 24 80</b></div>
+    </div>
+    <a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=Looiersweg+3a+5131BE+Alphen" target="_blank" rel="noopener" style="margin-top:16px">Wyznacz trasę</a>
+    <p style="font-size:13px;color:var(--muted)">Bez osadzonej mapy Google: zero śledzących cookies, dopóki nie klikniesz.</p>
+  </div>
+</div></section>
+
+<!-- ===== INTAKE · POWER-AFSLUITING ===== -->
+<style>
+.cta{background:var(--k);color:#fff;padding:clamp(70px,10vw,120px) 0}
+.cta .g{display:grid;gap:34px}@media(min-width:860px){.cta .g{grid-template-columns:1fr 1fr;align-items:start}}
+.cta h2{font-size:clamp(2.8rem,8vw,5.6rem);margin:0 0 16px}.cta h2 em{color:var(--red);font-style:normal}
+.cta .info{display:grid;gap:12px;margin-top:26px;color:#d4d5da}.cta .info b{color:#fff;display:block}
+form.f{background:#fff;color:var(--ink);border-radius:26px;padding:clamp(22px,4vw,34px);display:grid;gap:14px}
+form.f label{display:grid;gap:6px;font-weight:600;font-size:15px}
+form.f input,form.f select,form.f textarea{min-height:52px;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font:16px Barlow;background:var(--paper)}
+form.f textarea{min-height:90px}
+form.f .ck{display:flex;gap:10px;font-weight:400;font-size:14px;color:var(--muted);align-items:flex-start}form.f .ck input{min-height:0;width:20px;height:20px;margin-top:2px;accent-color:var(--red)}
+form.f .ok{display:none;background:#e7f5ec;color:#0a6b33;border-radius:14px;padding:14px;font-weight:600}
+footer{background:#000;color:#9a9ba1;padding:34px 0 110px;font-size:14px}@media(min-width:860px){footer{padding-bottom:34px}}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:8px;background:rgba(11,11,12,.92);backdrop-filter:blur(8px);border-radius:999px;padding:6px;transform:translateY(150%);transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.mbar.on{transform:none}.mbar .btn{flex:1;min-height:48px;padding:0 10px}
+@media(min-width:860px){.mbar{display:none}}
+</style>
+<section class="cta" id="intake"><div class="wrap g">
+  <div>
+    <h2 data-k="h12" class="cond rv">Pierwszy krok jest <em>za darmo</em></h2>
+    <p class="rv" style="color:#c9cad0;font-size:19px;max-width:30rem">Umów konsultację. Odezwiemy się, żeby ustalić termin. Wolisz najpierw zajęcia? Zapisz się na darmowy trening próbny.</p>
+    <div class="info">
+      <div><b data-k="info1">Looiersweg 3a, 5131 BE Alphen</b>Brabancja Północna</div>
+      <div><b data-k="info2">+31 6 53 78 24 80</b>info@up-gym.nl</div>
+      <div><b data-k="info3">Otwarte 24/7 dla członków</b>Konsultacja i zajęcia po umówieniu</div>
+    </div>
+  </div>
+  <form class="f" id="form" novalidate>
+    <label>Imię<input name="n" required autocomplete="name"></label>
+    <label>Telefon<input name="t" type="tel" required autocomplete="tel" pattern="\+?[0-9 ]{9,16}" title="06 12345678"></label>
+    <label>Mój cel<select name="d"><option>Schudnąć</option><option>Lepsza forma i zdrowie</option><option>PowerMama</option><option>Siła i wyniki</option></select></label>
+    <label>Coś, o czym powinniśmy wiedzieć? (opcjonalnie)<textarea name="m" placeholder="Np. kontuzja albo twoje doświadczenie"></textarea></label>
+    <label class="ck"><input type="checkbox" required name="c"> Zgadzam się na kontakt UP-Gym w sprawie konsultacji.</label>
+    <button class="btn red" type="submit">Umów darmową konsultację</button>
+    <div class="ok" id="ok">Dzięki! Zgłoszenie jest już w aplikacji u zespołu.</div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© UP-Gym · Ultimate Performance · Make your health matter</span><span><a href="https://app.example/" style="color:#fff">Team</a> · Prywatność · Regulamin · Bez śledzących cookies</span></div></footer>
+<div class="mbar" id="mbar"><a class="btn red" href="#intake">Konsultacja</a><a class="btn ghost" href="#prijzen" style="border-color:rgba(255,255,255,.3)">Cennik</a></div>
+
+<script>window.UPG_CFG={"url": "https://BRAK-SERWERA.supabase.co", "key": "brak", "gym": "up-gym", "gymId": "00000000-0000-0000-0000-000000000000", "v": "202612050122"};</script><script src="assets/base.js"></script><script src="assets/data.js"></script>
+<script>
+{
+const S0 = UPG.load(), P = (k) => UPG.price(S0, k);
+const eur = (n) => '€' + n.toFixed(2).replace('.', ',').replace(',00', '');
+const E = (k) => eur(+P(k));
+const G = {
+  afvallen: { tag: 'Polecane na redukcję', h: 'Fitness+ z comiesięcznymi pomiarami', li: ['Co miesiąc mierzymy, co się zmienia', 'Plan treningowy na miarę i instruktaż', 'Wsparcie żywieniowe, bez głodówek', 'Trening bez limitu, dostęp 24/7'], price: E('fitplus'), per: 'miesięcznie', coach: 'Camelia lub Gurcan', img: 'img/row.webp', alt: 'Members on the rowers' },
+  gezond: { tag: 'Polecane na lepszą formę', h: 'Fitness 24/7 z darmowym planem na start', li: ['Darmowa konsultacja i plan na pierwsze tygodnie', 'Spokojnie i bezpiecznie, także z dolegliwościami', 'Współpraca z fizjo i podologiem', 'Trenujesz, kiedy chcesz'], price: 'od ' + E('fit18'), per: 'miesięcznie przy 18 mies.', coach: 'Bart lub Chris', img: 'img/intake.webp', alt: 'Coach guiding an exercise' },
+  mama: { tag: 'Polecane w ciąży i po porodzie', h: 'PowerMama Ciąża lub Core Restore', li: ['Siła, stabilność i mobilność w ciąży', 'Po porodzie: brzuch, dno miednicy i postawa', 'Z kontrolą rozejścia mięśni w Core Restore', 'Mała grupa do 6 osób albo 1 na 1'], price: E('pm1'), per: 'grupa, 6 tygodni', coach: 'Camelia, trenerka PowerMama', img: 'img/core.webp', alt: 'Core Restore training' },
+  power: { tag: 'Dla tych, którzy chcą wyników', pw: true, h: 'WOD i Endurance bez limitu', li: ['WOD: technika, siła i trening dnia', 'Endurance: 45 min przygotowania do Hyroxa', 'Trener, były zawodnik', 'Plus wolna siłownia 24/7'], price: E('gu'), per: 'miesięcznie, bez limitu', coach: 'Johan', img: 'img/plates.webp', alt: 'Bumper plates on a barbell' },
+};
+const res = document.getElementById('res');
+const show = (k) => {
+  const g = G[k];
+  res.className = 'res' + (g.pw ? ' pw' : '');
+  res.innerHTML = `<div class="tx"><span class="tag">${g.tag}</span><h3>${g.h}</h3><ul>${g.li.map((l) => `<li>${l}</li>`).join('')}</ul>
+    <div class="meta"><div><b>${g.price}</b>${g.per}</div><div><b>${g.coach}</b>twój trener</div></div>
+    <a class="btn red" href="#intake">Umów darmową konsultację</a></div><div class="im"><img src="${g.img}" alt="${g.alt}"></div>`;
+};
+document.querySelectorAll('.chip').forEach((c) => c.addEventListener('click', () => {
+  document.querySelectorAll('.chip').forEach((x) => x.setAttribute('aria-pressed', x === c));
+  show(c.dataset.g); document.getElementById('form').d.selectedIndex = [...c.parentNode.children].indexOf(c);
+}));
+show('afvallen');
+
+const FIT = [['18 miesiącach', P('fit18')], ['12 miesiącach', P('fit12')], ['6 miesiącach', P('fit6')], ['miesięcznie', P('flex')]];
+const T = {
+  fit: () => `<div class="price"><div class="pc main"><h3>Fitness 24/7</h3><p>Wybierz okres umowy. Potem wypowiedzenie co miesiąc.</p>
+      <div class="amt" id="famt">${E('fit18')} <small>/ mies.</small></div><p id="flbl">przy 18 miesiącach</p>
+      <input type="range" min="0" max="3" step="1" value="0" id="fr" aria-label="Okres"><div class="lbls"><span>18 mies.</span><span>12</span><span>6</span><span>flex</span></div></div>
+    <div class="pc"><h3>Rodzina</h3><p>Wypowiedzenie po 6 miesiącach.</p><div class="plist"><div><span>1 rodzic + 2 dzieci</span><b>${E('fam1')}</b></div><div><span>2 rodziców + 2 dzieci</span><b>${E('fam2')}</b></div></div></div>
+    <div class="pc"><h3>Fitness+</h3><div class="amt">${E('fitplus')} <small>/ mies.</small></div><p>Pomiary co miesiąc, plan na miarę, instruktaż i wsparcie żywieniowe.</p></div></div>`,
+  groep: () => `<div class="price"><div class="pc main"><h3>Bez limitu</h3><div class="amt">${E('gu')} <small>/ mies.</small></div><p>WOD i Endurance, ile chcesz. Wypowiedzenie po 3 miesiącach.</p></div>
+    <div class="pc"><h3>Tygodniowo</h3><div class="plist"><div><span>1x w tygodniu</span><b>${E('g1')} / mies.</b></div><div><span>2x w tygodniu</span><b>${E('g2')} / mies.</b></div></div></div>
+    <div class="pc"><h3>Karnet na 10 wejść</h3><div class="amt">${E('rit10')}</div><p>Ważny 4 miesiące. Najpierw spróbować? Trening próbny jest darmowy.</p></div></div>`,
+  plus: () => `<div class="price"><div class="pc main"><h3>Trening personalny</h3><p>1 na 1, 45 minut, od raz w tygodniu. Z poradami żywieniowymi.</p><div class="amt" style="font-size:30px">${P('pt') ? E('pt') : 'Na zapytanie'}</div><p>Dopasowujemy do celu na konsultacji.</p></div>
+    <div class="pc"><h3>Coaching Neurotype</h3><p>Zaczyna się od testu osobowości treningowej. Nowy plan i pomiar co 4 tygodnie, z dietą. Także online.</p></div>
+    <div class="pc"><h3>PowerMama</h3><div class="plist"><div><span>Ciąża · grupa</span><b>${E('pm1')}</b></div><div><span>Ciąża · 1 na 1</span><b>${E('pm2')}</b></div><div><span>Core Restore</span><b>${E('core')}</b></div></div></div></div>`,
+};
+const pt = document.getElementById('ptab');
+const tab = (k) => { pt.innerHTML = T[k](); const r = document.getElementById('fr'); if (r) r.oninput = () => { const [l, p] = FIT[r.value]; document.getElementById('famt').innerHTML = `${eur(+p)} <small>/ mies.</small>`; document.getElementById('flbl').textContent = r.value == 3 ? 'wypowiedzenie co miesiąc, można zawiesić' : `przy ${l}, potem wypowiedzenie co miesiąc`; }; };
+document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => { document.querySelectorAll('.tabs button').forEach((x) => x.setAttribute('aria-selected', x === b)); tab(b.dataset.tab); }));
+tab('fit');
+
+const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+const mbar = document.getElementById('mbar');
+addEventListener('scroll', () => mbar.classList.toggle('on', scrollY > innerHeight * .8), { passive: true });
+
+}
+</script>
+<script src="assets/site.js"></script>
+</body>
+</html>
