@@ -152,5 +152,22 @@
     };
   }
 
-  start();
+  // Voorbeeldmodus: zonder server en zonder inloggen, met voorbeelddata; er wordt niets naar de server gestuurd.
+  const PREVIEW = CFG.key === 'brak' || /[?&]voorbeeld/.test(location.search);
+  async function preview() {
+    if (!window.UPG_DEMO) { const sc = document.createElement('script'); sc.src = 'assets/demo.js'; await new Promise((r) => { sc.onload = r; sc.onerror = r; document.head.appendChild(sc); }); }
+    if (!localStorage.getItem('upg-preview')) { localStorage.setItem(UPG.KEY, JSON.stringify(window.UPG_DEMO || window.UPG_BASE)); localStorage.setItem('upg-preview', '1'); }
+    C.push = () => {}; C.role = 'owner';
+    sessionStorage.setItem('upg-staff', sessionStorage.getItem('upg-staff') || 'owner'); sessionStorage.setItem('upg-role', 'coach'); sessionStorage.setItem('upg-coach', 'johan');
+    if (!location.hash.startsWith('#coach/')) location.hash = '#coach/dashboard';
+    const s = document.createElement('script'); s.textContent = document.getElementById('appjs').textContent; document.body.appendChild(s);
+    const bar = () => { const a = document.querySelector('.acct'); if (a && !a.dataset.pv) { a.dataset.pv = 1; a.style.background = '#e1262d'; a.querySelector('span').innerHTML = 'Voorbeeldmodus · voorbeelddata · <b>' + ({ owner: 'Eigenaar', desk: 'Receptie', coach: 'Coach' }[sessionStorage.getItem('upg-staff')]) + '</b>'; a.lastElementChild.innerHTML = '<button data-cloud="role">Rol wisselen</button><button data-cloud="pvreset">Opnieuw</button>'; } };
+    new MutationObserver(bar).observe(app, { childList: true }); bar();
+  }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-cloud]'); if (!b || !PREVIEW) return;
+    if (b.dataset.cloud === 'role') { const order = ['owner', 'desk', 'coach'], cur = sessionStorage.getItem('upg-staff'); sessionStorage.setItem('upg-staff', order[(order.indexOf(cur) + 1) % 3]); location.hash = '#coach/dashboard'; location.reload(); }
+    if (b.dataset.cloud === 'pvreset') { localStorage.removeItem('upg-preview'); location.reload(); }
+  });
+  PREVIEW ? preview() : start();
 })();
