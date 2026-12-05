@@ -155,7 +155,7 @@
   // Voorbeeldmodus: zonder server en zonder inloggen, met voorbeelddata; er wordt niets naar de server gestuurd.
   const PREVIEW = CFG.key === 'brak' || /[?&]voorbeeld/.test(location.search);
   async function preview() {
-    if (!window.UPG_DEMO) { const sc = document.createElement('script'); sc.src = 'assets/demo.js'; await new Promise((r) => { sc.onload = r; sc.onerror = r; document.head.appendChild(sc); }); }
+    if (!window.UPG_DEMO) { const sc = document.createElement('script'); sc.src = 'assets/demo.js?v=' + CFG.v; await new Promise((r) => { sc.onload = r; sc.onerror = r; document.head.appendChild(sc); }); }
     if (!localStorage.getItem('upg-preview')) { localStorage.setItem(UPG.KEY, JSON.stringify(window.UPG_DEMO || window.UPG_BASE)); localStorage.setItem('upg-preview', '1'); }
     C.push = () => {}; C.role = 'owner';
     sessionStorage.setItem('upg-staff', sessionStorage.getItem('upg-staff') || 'owner'); sessionStorage.setItem('upg-role', 'coach'); sessionStorage.setItem('upg-coach', 'johan');
