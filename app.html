@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>UP-Gym app</title>
-<meta name="theme-color" content="#0b0b0c">
+<meta name="theme-color" content="#141517">
 <meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="img/logo.webp">
@@ -24,6 +24,59 @@ html,body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Barlo
 button,input,select,textarea{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 [data-act=sampleimp],[data-act=switch],[data-act=reset],[data-act=demomenu]{display:none!important}
+</style>
+<style id="floor">
+/* UG1 – "Podłoga siłowni": rubber floor, chalk, steel; colour only where it means something (red = action, plate colours = data) */
+:root{--k:#0c0d0e;--k2:#1b1d20;--paper:#141517;--card:#1d1f22;--card2:#25282c;--ink:#ecebe6;--muted:#9c9ea3;--line:#2e3136;--ok:#3cc173;--warn:#f0b43a;--info:#6b9cf2;
+  --p25:#e1262d;--p20:#2f63d8;--p15:#f0c02f;--p10:#2f9e5e;color-scheme:dark}
+html body{background:var(--paper);background-image:linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px);background-size:120px 120px;background-attachment:fixed}
+html body ::selection{background:var(--red);color:#fff}
+html body :focus-visible{outline:3px solid var(--p15);outline-offset:2px}
+html body .top{background:transparent;padding:18px 16px 8px}
+html body .top h1{font:800 clamp(38px,9vw,56px)/.9 'Barlow Condensed';text-transform:none;letter-spacing:-.01em;margin:18px 0 6px}
+html body .top p{color:var(--muted)}
+html body h2.sec{font:800 30px/1 'Barlow Condensed';letter-spacing:-.005em;color:var(--ink)}
+html body .card{background:var(--card);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
+html body .card h3{font:800 22px/1.05 'Barlow Condensed';letter-spacing:.005em}
+html body .kpi b{font:800 40px/1 'Barlow Condensed';font-variant-numeric:tabular-nums}
+html body .kpi.dk{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+html body .kpi.dk b{color:var(--paper)}
+html body .kpi.dk,html body .kpi.dk *:not(b){color:#4a4d52}
+html body .btn{border-radius:14px;min-height:48px}
+html body .btn.p{background:var(--red);color:#fff;box-shadow:0 4px 0 #8e1217;font-weight:700}
+html body .btn.p:active{transform:translateY(3px);box-shadow:0 1px 0 #8e1217}
+html body .btn.g{background:var(--card2);border:1px solid var(--line);color:var(--ink)}
+html body .pill{background:var(--card2);color:var(--ink)}
+html body .pill.ok{background:rgba(60,193,115,.16);color:var(--ok)}
+html body .pill.warn{background:rgba(240,180,58,.16);color:var(--warn)}
+html body .pill.bad{background:rgba(225,38,45,.18);color:#ff6a70}
+html body .pill.info{background:rgba(107,156,242,.16);color:var(--info)}
+html body .bnav{background:rgba(12,13,14,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+html body .bnav a[aria-current=page]{color:#fff}
+html body .bnav a[aria-current=page]::before{content:"";position:absolute;top:0;left:30%;right:30%;height:3px;border-radius:0 0 3px 3px;background:var(--red)}
+html body .side{background:#0e0f10;border-right:1px solid var(--line)}
+html body .sheet{background:var(--k2);color:var(--ink)}
+html body .sheet-bg{background:rgba(0,0,0,.65)}
+html body .toast{background:var(--ink);color:var(--paper)}
+html body .demo{background:#2a0d0f;color:#ffb4b6}
+html body .demo a,html body .demo button{background:var(--card2);color:var(--ink)}
+html body input,html body select,html body textarea,html body .in,html body textarea.in{background:var(--card2);color:var(--ink);border-color:var(--line)}
+html body input::placeholder,html body textarea::placeholder{color:#6f7277}
+html body .tabs button,html body .ed-tabs button,html body .dcol,html body .x,html body .ck,html body .ex,html body .mini,html body .tpl .er,html body .tpl .er input{background:var(--card);color:var(--ink);border-color:var(--line)}
+html body .tabs button.on,html body .ed-tabs button.on,html body .tabs button[aria-pressed=true],html body .ed-tabs button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+html body .ck.on,html body .set.done .ck{background:var(--ok);border-color:var(--ok);color:#06210f}
+html body .set.done input{background:rgba(60,193,115,.12);border-color:rgba(60,193,115,.4)}
+html body .cbars i,html body .dots i,html body .fill,html body .fx-prog{background:#2b2e33}
+html body .fx-meta span{background:var(--card2)}
+html body a.row:active{background:var(--card2)}
+html body .row{border-color:var(--line)}
+html body a{color:inherit}
+html body .ed-pv iframe{border-color:var(--line)}
+html body .login{background:var(--paper)}
+html body .opt{background:var(--card);border-color:var(--line);color:var(--ink)}
+html body [style*="background:#fdeceb"]{background:rgba(225,38,45,.16)!important;color:#ffb4b6!important}
+html body [style*="background:#eef5fd"],html body [style*="background:#f5f9fe"]{background:rgba(107,156,242,.1)!important;border-color:rgba(107,156,242,.35)!important}
+html body .pill[style*="background:#fff"]{background:var(--card2)!important}
 </style>
 </head>
 <body>
@@ -147,7 +200,7 @@ label.f{display:grid;gap:5px;font-size:14px;font-weight:600;margin-bottom:10px}
 </style>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <div id="root"></div>
-<script>window.UPG_CFG={"url": "https://BRAK-SERWERA.supabase.co", "key": "brak", "gym": "up-gym", "gymId": "00000000-0000-0000-0000-000000000000", "v": "202612050139"};</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="assets/base.js?v=202612050139"></script><script src="assets/data.js?v=202612050139"></script>
+<script>window.UPG_CFG={"url": "https://BRAK-SERWERA.supabase.co", "key": "brak", "gym": "up-gym", "gymId": "00000000-0000-0000-0000-000000000000", "v": "202612051248"};</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="assets/base.js?v=202612051248"></script><script src="assets/data.js?v=202612051248"></script>
 <script type="text/plain" id="appjs">
 {
 const { load, save, reset, uid, today, addDays, monday, dow, eur, esc, DAYS, DAYS_LONG } = window.UPG;
@@ -962,6 +1015,6 @@ window.UPG_APP = { reload(m) { S = load(); route(); if (m) toast(m); } };
 route();
 }
 </script>
-<script src="assets/cloud.js?v=202612050139"></script>
+<script src="assets/cloud.js?v=202612051248"></script>
 </body>
 </html>
